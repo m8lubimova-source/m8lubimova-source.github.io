@@ -1,0 +1,1 @@
+.icon-tile{--tile-size:44px;width:var(--tile-size);height:var(--tile-size);color:var(--color-icon-accent);background-color:var(--color-bg-accent-subtle);border-radius:var(--radius-button);flex-shrink:0;justify-content:center;align-items:center;display:inline-flex}.icon-tile--s{--tile-size:40px}

@@ -1,4 +1,4 @@
-const vault = {"url":"/case-vault/e355be55b102ef161232aec5.bin","salt":[224,217,186,137,239,142,28,228,123,127,191,0,200,97,42,167],"nonce":[164,207,133,57,45,39,144,86,137,85,252,186],"iterations":600000,"routes":["/bazar","/bazar/subscription","/bazar/school","/bazar/design-system"]}
+const vault = {"url":"/case-vault/b289ceff3fe9db3fac3b63f1.bin","salt":[142,224,116,81,85,255,114,178,61,177,170,176,22,73,214,201],"nonce":[120,139,233,131,4,6,114,123,113,103,9,91],"iterations":600000,"routes":["/bazar","/bazar/subscription","/bazar/school","/bazar/design-system"]}
 function isPrivateMedia(pathname) {
   return /^\/images\/(?:bazar-(?:design-system|school|subscription)\/|case-art\/(?:analyst|school|design-system)-|related\/(?:analyst|school|design-system)-)/.test(pathname)
 }

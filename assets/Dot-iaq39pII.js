@@ -1,0 +1,1 @@
+import{l as e}from"./index-DHhqu3H5.js";var t=e();function n({color:e=`muted`}){return(0,t.jsx)(`span`,{className:`dot dot--`+e,"aria-hidden":`true`})}export{n as t};

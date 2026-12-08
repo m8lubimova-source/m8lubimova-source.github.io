@@ -1,1 +1,0 @@
-import{h as e,m as t}from"./index-DHhqu3H5.js";var n=e(t(),1),r=`Мария Любимова · Product UX/UI Designer`;function i(e){(0,n.useEffect)(()=>{document.title=e?e+` · Мария Любимова`:r},[e])}export{i as t};

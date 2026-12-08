@@ -1,0 +1,1 @@
+import{l as e}from"./index-IoXJFMVG.js";var t=e();function n({icon:e,size:n=`m`}){return(0,t.jsx)(`span`,{className:`icon-tile icon-tile--`+n,children:(0,t.jsx)(e,{size:20,"aria-hidden":`true`})})}export{n as t};

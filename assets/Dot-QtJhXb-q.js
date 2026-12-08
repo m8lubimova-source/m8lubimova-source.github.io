@@ -1,0 +1,1 @@
+import{l as e}from"./index-IoXJFMVG.js";var t=e();function n({color:e=`muted`}){return(0,t.jsx)(`span`,{className:`dot dot--`+e,"aria-hidden":`true`})}export{n as t};

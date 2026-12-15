@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Bazar access events</title>
+<body>
+<script>
+// Opaque sandbox, no access to the parent document, its form or storage.
+if (parent !== window && location.hostname === 'marialubimova.ru') {
+  const allowed = new Set(['bazar_gate','bazar_input','bazar_submit','bazar_rejected','bazar_error','bazar_unlocked'])
+  window.clarity = function () { (window.clarity.q ||= []).push(arguments) }
+  addEventListener('message', e => {
+    if (e.source === parent && e.origin === 'https://marialubimova.ru' && allowed.has(e.data)) {
+      window.clarity('event', e.data)
+    }
+  })
+  const tag = document.createElement('script')
+  tag.src = 'https://www.clarity.ms/tag/zqh9gixo7e'
+  document.head.appendChild(tag)
+}
+</script>

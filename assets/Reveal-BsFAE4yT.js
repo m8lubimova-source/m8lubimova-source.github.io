@@ -1,0 +1,1 @@
+import{u as e}from"./index-jhFQ3uAq.js";var t=e();function n({as:e=`div`,className:n=``,children:r}){return(0,t.jsx)(e,{className:n,children:r})}export{n as t};

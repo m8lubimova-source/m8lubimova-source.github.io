@@ -1,0 +1,1 @@
+import{u as e}from"./index-_Ul082b1.js";var t=e();function n({value:e}){return(0,t.jsx)(`span`,{children:e})}export{n as t};
